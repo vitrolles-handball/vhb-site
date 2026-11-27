@@ -1,1 +1,2 @@
-{"cleanUrls": true, "trailingSlash": false}
+{"cleanUrls": true, "trailingSlash": false, "rewrites": [{"source": "/img/:f", "destination": "/:f"}, {"source": "/js/:f", "destination": "/:f"}]}
+
