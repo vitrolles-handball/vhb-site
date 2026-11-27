@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitrolles Handball — Accueil</title>
+<meta name="description" content="Vitrolles Handball, le club de handball de Vitrolles depuis 1975 : équipes du baby-hand aux seniors, horaires d'entraînement, matchs, actualités et inscriptions.">
+<link rel="icon" type="image/png" href="/img/aaac56eb54b329d6da2da2156a085599.png">
+<meta property="og:title" content="Vitrolles Handball — Accueil">
+<meta property="og:description" content="Vitrolles Handball, le club de handball de Vitrolles depuis 1975 : équipes du baby-hand aux seniors, horaires d'entraînement, matchs, actualités et inscriptions.">
+<meta property="og:image" content="/img/f5f677778cc4b281da86ce52fe24be59.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#C8102E}a:hover{color:#9E0B23}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.5px}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}
+@keyframes mq{to{transform:translateX(-50%)}}
+.fade{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.kb{animation:kb 9s ease-out both}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+.lift{transition:transform .3s,box-shadow .3s}.lift:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(11,10,12,.18)}
+.btn{transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.zi{overflow:hidden}.zi img{transition:transform .7s}.zi:hover img{transform:scale(1.06)}
+.nav{transition:color .2s}.nav:hover{color:#E2B33A !important}
+.mq{animation:mq 35s linear infinite}.mq:hover{animation-play-state:paused}
+
+.intro{position:fixed;inset:0;z-index:9999;overflow:hidden;cursor:pointer;pointer-events:auto;animation:introGone 0s linear 3.5s forwards}
+.intro .half{position:absolute;left:0;right:0;height:50%;background:#0B0A0C}
+.intro .ht{top:0;animation:splitUp .8s cubic-bezier(.77,0,.18,1) 2.7s forwards}
+.intro .hb{bottom:0;animation:splitDown .8s cubic-bezier(.77,0,.18,1) 2.7s forwards}
+.intro .ct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:ctOut .35s ease-in 2.45s forwards}
+.intro .bands{position:absolute;left:0;right:0;top:50%;height:120px;margin-top:-128px}
+.intro .bd{position:absolute;left:0;right:0;transform-origin:left;transform:scaleX(0);animation:bandIn .65s cubic-bezier(.7,0,.2,1) forwards,bandOut .55s cubic-bezier(.7,0,.3,1) forwards}
+.intro .b1{top:0;height:12px;background:#E2B33A;animation-delay:.1s,1.75s}
+.intro .b2{top:12px;height:10px;background:#C8102E;animation-delay:.17s,1.81s}
+.intro .b3{top:22px;height:76px;background:#E2B33A;animation-delay:.24s,1.87s}
+.intro .b4{top:98px;height:10px;background:#C8102E;animation-delay:.31s,1.93s}
+.intro .b5{top:108px;height:12px;background:#E2B33A;animation-delay:.38s,1.99s}
+.intro .lg{position:relative;width:150px;height:150px;border-radius:50%;overflow:hidden;opacity:0;transform:scale(.3) rotate(-25deg);animation:logoIn .7s cubic-bezier(.2,1.5,.4,1) .85s forwards;box-shadow:0 0 0 4px #E2B33A,0 0 0 10px rgba(11,10,12,.9),0 18px 50px rgba(0,0,0,.6)}
+.intro .lg img{width:100%;height:100%;object-fit:contain;border-radius:50%;display:block}
+.intro .lg:after{content:"";position:absolute;inset:-20%;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.65) 50%,transparent 60%);transform:translateX(-120%);animation:shine .9s ease-in-out 1.45s forwards}
+.intro .nm{position:relative;margin-top:34px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:46px;letter-spacing:9px;color:#fff;text-transform:uppercase;white-space:nowrap;display:flex}
+.intro .nm span{display:inline-block;opacity:0;transform:translateY(26px);animation:ltr .45s cubic-bezier(.2,.8,.3,1) forwards}
+.intro .ln{width:0;height:2px;background:#E2B33A;margin-top:14px;animation:lnIn .5s ease-out 1.95s forwards}
+.intro .yr{position:relative;margin-top:12px;font-family:Inter,sans-serif;font-weight:600;font-size:13px;letter-spacing:7px;color:#E2B33A;text-transform:uppercase;opacity:0;animation:fadeIn .5s ease-out 2.05s forwards}
+@keyframes bandIn{to{transform:scaleX(1)}}
+@keyframes bandOut{from{transform:scaleX(1);transform-origin:right}to{transform:scaleX(0);transform-origin:right}}
+@keyframes logoIn{to{opacity:1;transform:none}}
+@keyframes shine{to{transform:translateX(120%)}}
+@keyframes ltr{to{opacity:1;transform:none}}
+@keyframes lnIn{to{width:220px}}
+@keyframes fadeIn{to{opacity:1}}
+@keyframes ctOut{to{opacity:0;transform:scale(.96)}}
+@keyframes splitUp{to{transform:translateY(-100%)}}
+@keyframes splitDown{to{transform:translateY(100%)}}
+@keyframes introGone{to{visibility:hidden;pointer-events:none}}
+@media (max-width:600px){.intro .nm{font-size:28px;letter-spacing:4px}.intro .lg{width:112px;height:112px}.intro .bands{transform:scaleY(.7)}}
+.withintro .fade{animation-delay:3s}.withintro .fade.d1{animation-delay:3.15s}.withintro .fade.d2{animation-delay:3.3s}.withintro .fade.d3{animation-delay:3.45s}.withintro .kb{animation-delay:2.8s}
+@media (max-width:600px){.intro .nm{font-size:30px;letter-spacing:6px}.intro .lg{width:110px;height:110px}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}}
+@media (max-width:760px){
+.hd-burger{display:inline-flex !important}
+.hd-nav,.hd-cta{display:none !important}
+.hd-open .hd-nav{display:flex !important;flex-direction:column;width:100%;order:3;padding-bottom:8px}
+.hd-open .hd-cta{display:inline-block !important;order:4;margin-bottom:12px}
+.hd-logo img{width:48px !important;height:48px !important}
+.hd-logo div{font-size:21px !important}
+.hd-wrap{padding:10px 18px !important}
+h1{font-size:clamp(44px,13vw,64px) !important;line-height:.95 !important;overflow-wrap:break-word}
+h2{font-size:clamp(32px,9.5vw,44px) !important}
+[style*="font-size: 64px"]{font-size:44px !important}
+[style*="font-size: 52px"],[style*="font-size: 48px"]{font-size:36px !important}
+[style*="minmax(480px"],[style*="minmax(320px"],[style*="minmax(300px"]{grid-template-columns:1fr !important}
+[style*="minmax(200px"]{grid-template-columns:1fr 1fr !important}
+[style*="minmax(200px"] > div{padding:22px 10px !important}
+[style*="padding: 104px"],[style*="padding: 96px"],[style*="padding: 88px"],[style*="padding: 72px"]{padding-top:56px !important;padding-bottom:56px !important}
+[style*="padding: 24px 24px 96px"],[style*="padding: 40px 24px 88px"],[style*="padding: 48px 24px 88px"]{padding-bottom:56px !important}
+[style*="max-width: 1240px"]{padding-left:18px !important;padding-right:18px !important}
+.hero-pad{padding:4px 18px 110px !important}
+.hero-img{position:relative !important;width:100% !important;height:300px !important}
+.hero-img img{object-position:100% center !important}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0B0A0C 0%,rgba(11,10,12,0) 50%)}
+.hero-grad{display:none !important}
+.m-hist{aspect-ratio:4/3 !important;object-position:center 30%}
+.m-actu{aspect-ratio:1/1 !important}
+.m-staff{aspect-ratio:4/5 !important;min-height:0 !important;height:auto !important;object-position:center top}
+.m-team{aspect-ratio:4/3 !important}
+.sc-name{font-size:17px !important}
+.sc-box{width:46px !important;font-size:28px !important;border-radius:10px !important}
+.sc-row{gap:8px !important}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>[v-cloak]{display:none}</style>
+</head>
+<body>
+<div id="app" v-cloak></div>
+<script type="text/x-template" id="tpl">
+<div :class="V.rootCls" style="font-family: Inter, sans-serif; color: #0B0A0C; width: 100%; position: relative">
+<template v-if="V.intro">
+<div class="intro" @click="V.skip" role="presentation" aria-hidden="true">
+<div class="half ht"></div><div class="half hb"></div>
+<div class="ct">
+<div class="bands"><div class="bd b1"></div><div class="bd b2"></div><div class="bd b3"></div><div class="bd b4"></div><div class="bd b5"></div></div>
+<div class="lg"><img src="/img/aaac56eb54b329d6da2da2156a085599.png" alt=""></div>
+<div class="nm"><span style="animation-delay: 1.300s">V</span><span style="animation-delay: 1.335s">i</span><span style="animation-delay: 1.370s">t</span><span style="animation-delay: 1.405s">r</span><span style="animation-delay: 1.440s">o</span><span style="animation-delay: 1.475s">l</span><span style="animation-delay: 1.510s">l</span><span style="animation-delay: 1.545s">e</span><span style="animation-delay: 1.580s">s</span><span style="animation-delay: 1.615s">&nbsp;</span><span style="animation-delay: 1.650s">H</span><span style="animation-delay: 1.685s">a</span><span style="animation-delay: 1.720s">n</span><span style="animation-delay: 1.755s">d</span><span style="animation-delay: 1.790s">b</span><span style="animation-delay: 1.825s">a</span><span style="animation-delay: 1.860s">l</span><span style="animation-delay: 1.895s">l</span></div>
+<div class="ln"></div>
+<div class="yr">Depuis 1975</div>
+</div>
+</div>
+</template>
+<vhb-header active="accueil"></vhb-header>
+
+<section style="position: relative; overflow: hidden; background: #0B0A0C; color: #fff">
+<div class="hero-img" style="position: absolute; top: 0; right: 0; bottom: 0; width: 62%; overflow: hidden"><img class="kb" src="/img/4848811f4b515cd84b5dedd71af3fafe.jpg" alt="Le maillot n°11, premier maillot du club de Vitrolles Handball" style="width: 100%; height: 100%; object-fit: cover; object-position: 75% center; display: block"></div>
+<div class="hero-grad" style="position: absolute; inset: 0; background: linear-gradient(90deg, #0B0A0C 0%, #0B0A0C 38%, rgba(11,10,12,.55) 52%, rgba(11,10,12,0) 70%)"></div>
+<div class="hero-pad" style="position: relative; max-width: 1240px; margin: 0 auto; padding: 130px 24px 170px">
+<div style="max-width: 620px">
+<div class="fade" style="color: #E2B33A; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 14px">Depuis 1975</div>
+<h1 class="fade d1" style="font-size: 104px; line-height: .9; margin: 16px 0 24px">Vivre<br><span style="color: #E2B33A">Hand'Semble !</span></h1>
+<p class="fade d2" style="font-size: 19px; line-height: 1.6; color: #E4E7EB; margin: 0 0 32px">Le club de handball de Vitrolles forme les jeunes et fait vivre la passion du hand, du baby-hand jusqu'aux équipes seniors.</p>
+<div class="fade d3" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/contact" class="btn" style="background: #C8102E; color: #fff; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700">Rejoindre le club</a>
+<a href="/matchs" class="btn" style="border: 2px solid #fff; color: #fff; text-decoration: none; padding: 14px 26px; border-radius: 999px; font-weight: 600">Voir les prochains matchs</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="fade d3" style="max-width: 1240px; margin: -60px auto 0; padding: 0 24px; position: relative">
+<div style="background: #fff; border-radius: 20px; box-shadow: 0 12px 40px rgba(11,10,12,.15); display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); overflow: hidden; border-top: 6px solid #C8102E">
+<div style="padding: 32px; text-align: center"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 64px; font-weight: 800; line-height: 1; color: #C8102E">50+</div><div style="color: #4B5563; font-weight: 500">ans d'histoire</div></div>
+<div style="padding: 32px; text-align: center"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 64px; font-weight: 800; line-height: 1; color: #C8102E">10</div><div style="color: #4B5563; font-weight: 500">équipes</div></div>
+<div style="padding: 32px; text-align: center"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 64px; font-weight: 800; line-height: 1; color: #C8102E">250+</div><div style="color: #4B5563; font-weight: 500">licenciés</div></div>
+<div style="padding: 32px; text-align: center"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 64px; font-weight: 800; line-height: 1; color: #C8102E">300+</div><div style="color: #4B5563; font-weight: 500">matchs par an</div></div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px 64px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 32px">
+<h2 style="font-size: 56px; margin: 0">Prochains matchs</h2>
+<a href="/matchs" style="font-weight: 600">Tout le calendrier →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
+<template v-for="(m, $index) in V.matchs">
+<article class="rv lift" style="border: 1px solid #E2E5EA; border-left: 6px solid #E2B33A; border-radius: 16px; padding: 24px; background: #fff">
+<div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">{{ m.equipe }}</div>
+<div style="font-family: 'Barlow Condensed', sans-serif; font-size: 30px; font-weight: 700; text-transform: uppercase; margin: 16px 0 8px">Vitrolles vs {{ m.adv }}</div>
+<div style="color: #4B5563">{{ m.quand }} · {{ m.lieu }}</div>
+</article>
+</template>
+</div>
+</section>
+
+<section style="background: #0B0A0C; color: #fff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div class="rv" style="flex: 1 1 380px; min-width: 0">
+<h2 style="font-size: 56px; margin: 0 0 16px">Nos <span style="color: #E2B33A">équipes</span></h2>
+<p style="color: #C9CED6; font-size: 18px; line-height: 1.6; margin: 0 0 28px">Du baby-hand aux seniors, il y a une place pour chacun et chacune au club : une équipe Seniors 1 en Pré-Nationale, une équipe Seniors 2 en Excellence , toute une filière jeunes, filles et garçons, et une section loisirs.</p>
+<a href="/equipes" class="btn" style="display: inline-block; background: #E2B33A; color: #0B0A0C; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700">Découvrir les équipes</a>
+</div>
+<div class="rv zi" style="flex: 1 1 520px; min-width: 0; border-radius: 20px">
+<img src="/img/f5f677778cc4b281da86ce52fe24be59.jpg" alt="Photo officielle de l'équipe Seniors 1 Pré-Nationale de Vitrolles Handball" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 42%; display: block">
+</div>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 96px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div class="rv zi" style="flex: 1 1 340px; min-width: 0; max-width: 440px; border-radius: 20px">
+<img class="m-hist" src="/img/a21d82827fe6b016b955c9e90089dcb3.jpg" alt="Anciens joueurs du club avec leurs maillots encadrés" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block">
+</div>
+<div class="rv" style="flex: 1 1 460px; min-width: 0">
+<h2 style="font-size: 56px; margin: 0 0 20px">50 ans de handball à <span style="color: #C8102E">Vitrolles</span></h2>
+<p style="font-size: 18px; line-height: 1.7; color: #4B5563; margin: 0 0 28px">Des débuts dans les années 70 à l'époque de l'OM Vitrolles, le club a une longue histoire. Aujourd'hui, Vitrolles Handball Jeunes forme les jeunes de la ville et fait évoluer son équipe première en Pré-Nationale.</p>
+<a href="/club" class="btn" style="display: inline-block; background: #C8102E; color: #fff; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700">L'histoire du club</a>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 0 24px 96px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 32px">
+<h2 style="font-size: 56px; margin: 0">Dernières <span style="color: #C8102E">actus</span></h2>
+<a href="/actus" style="font-weight: 600">Toutes les actualités →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<template v-for="(a, $index) in V.actus">
+<a :href="a.lien" class="rv lift" style="display: flex; flex-direction: column; background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 6px 24px rgba(11,10,12,.08); text-decoration: none; color: #0B0A0C">
+<div class="zi"><img class="m-actu" :src="a.img" :alt="a.titre" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; display: block"></div>
+<div style="padding: 18px 20px 22px"><div style="color: #4B5563; font-size: 13px; font-weight: 600">{{ a.date }}</div><h3 style="font-size: 24px; line-height: 1.05; margin: 6px 0 0">{{ a.titre }}</h3></div>
+</a>
+</template>
+</div>
+</section>
+
+<section style="background: #F5F3EE">
+<div style="max-width: 1240px; margin: 0 auto; padding: 88px 24px">
+<div class="rv" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; margin-bottom: 36px">
+<h2 style="font-size: 56px; margin: 0">Le staff <span style="color: #C8102E">technique</span></h2>
+<a href="/staff" style="font-weight: 600">Voir tout le staff →</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px">
+<template v-for="(s, $index) in V.staff">
+<a href="/staff" class="rv lift" style="display: block; background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 6px 24px rgba(11,10,12,.08); text-decoration: none; color: #0B0A0C">
+<div class="zi"><img class="m-staff" :src="s.photo" :alt="s.nom" style="width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block"></div>
+<div style="padding: 20px 22px 24px">
+<h3 style="font-size: 26px; margin: 0 0 4px">{{ s.nom }}</h3>
+<div style="color: #4B5563; line-height: 1.5">{{ s.role }}</div>
+</div>
+</a>
+</template>
+</div>
+</div>
+</section>
+
+<section style="padding: 88px 0">
+<h2 class="rv" style="font-size: 56px; margin: 0 0 40px; text-align: center; padding: 0 24px">Ils nous <span style="color: #C8102E">soutiennent</span></h2>
+<div style="overflow: hidden">
+<div class="mq" style="display: flex; gap: 20px; width: max-content">
+<template v-for="(l, $index) in V.logos">
+<div :style="'width: 200px; height: 110px; border: 1px solid #E2E5EA; border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box; background: '+(l.bg)+'; flex-shrink: 0'">
+<img :src="l.src" :alt="l.nom" style="max-width: 100%; max-height: 100%; object-fit: contain">
+</div>
+</template>
+</div>
+</div>
+<div class="rv" style="max-width: 1240px; margin: 56px auto 0; padding: 0 24px">
+<div style="background: #0B0A0C; color: #fff; border-radius: 24px; padding: 48px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; border-left: 10px solid #E2B33A">
+<div style="flex: 1 1 420px; min-width: 0"><h3 style="font-size: 40px; margin: 0 0 8px">Devenez <span style="color: #E2B33A">partenaire</span> du club</h3><p style="margin: 0; font-size: 17px; color: #C9CED6">Associez votre entreprise à la formation des jeunes handballeurs vitrollais.</p></div>
+<a href="/partenaires" class="btn" style="background: #C8102E; color: #fff; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700">Devenir partenaire</a>
+</div>
+</div>
+</section>
+
+<vhb-footer></vhb-footer>
+</div>
+</script>
+<script src="/js/vue.js"></script>
+<script src="/js/site.js"></script>
+<script>
+const PageLogic = (function(){
+
+class Component extends DCLogic {
+renderVals() {
+const b = (id) => '/img/' + id + '.jpg';
+if (this._intro === undefined) { let seen = false; try { seen = sessionStorage.getItem('vhb-intro') === '1'; sessionStorage.setItem('vhb-intro', '1'); } catch (e) {} this._intro = !seen; }
+const intro = this._intro && !(this.state && this.state.skip);
+const logos = [
+{ nom: 'Fédération française de handball', src: '/img/de773597930dff43d6e892ccd20a14d2.png', bg: '#fff' },
+{ nom: 'Ligue Région Sud de handball', src: '/img/4a91ec95943a8f4b094a3294351513db.png', bg: '#fff' },
+{ nom: 'Comité des Bouches-du-Rhône de handball', src: '/img/73976a3073f0d31705290455b6073f8a.png', bg: '#fff' },
+{ nom: 'Ville de Vitrolles', src: '/img/ef1981bdf278293fba39a129634e53b4.png', bg: '#fff' },
+{ nom: 'Pano sign service', src: '/img/4d98ca8577baeac40bd05a01e97c04a1.png', bg: '#fff' },
+{ nom: "SoCoo'c", src: '/img/41332cd3588f89676d44611b32feb7be.png', bg: '#fff' },
+{ nom: 'Traiteur du 8 Mai', src: '/img/244c6cc388bc04964bfd518d1c216f6b.png', bg: '#fff' },
+{ nom: 'SEDES', src: '/img/ad52ba5019f8e2f0946878fe08ce8726.png', bg: '#fff' },
+{ nom: 'Cova Formation', src: '/img/9054d12a9e592e9938a1e35945d4db4e.png', bg: '#fff' },
+{ nom: 'V and B Vitrolles', src: '/img/9cca28e6c82f4c4385ef2f02bc8e42ae.png', bg: '#0B0A0C' },
+{ nom: 'Fit Sisters', src: '/img/a7c1a13b020f40a6bc922cdb32228b27.png', bg: '#fff' },
+{ nom: 'Diagadom', src: '/img/b578e328b887f0ce1f25232a45799397.png', bg: '#fff' }
+];
+return {
+intro: intro,
+rootCls: this._intro ? 'withintro' : '',
+skip: () => this.setState({ skip: true }),
+matchs: [
+{ equipe: 'Moins de 18', adv: 'Gardanne Simiane HB', quand: 'Sam. 28/11/2026 · 16h30', lieu: 'Domicile' },
+{ equipe: 'Seniors 1 · PN', adv: 'Châteauneuf HB', quand: 'Sam. 28/11/2026 · 18h45', lieu: 'Domicile' },
+{ equipe: 'Seniors 2 · Excellence', adv: 'HBC Arlésien', quand: 'Dim. 29/11/2026 · 15h00', lieu: 'Domicile' }
+],
+staff: [
+{ nom: 'Éric Quintin', role: 'Responsable filière jeunes', photo: '/img/94a5754bbe2dbd2a3c379e2ada14f910.jpg' },
+{ nom: 'Salahdine Chenanef', role: 'Entraîneur Seniors 1 (Pré-Nationale)', photo: '/img/076979b3c999071d050b2ce74d6f28fa.jpg' },
+{ nom: 'Yann Quintin', role: 'Responsable filière jeunes & entraîneur adjoint', photo: '/img/7a344ede4b1b657c3a431688a446b8a9.jpg' },
+{ nom: 'Daouda Karaboué', role: 'Responsable filière gardiens de but & entraîneur adjoint', photo: '/img/28bee96740ec41b9f9489aa2e48de687.jpg' }
+],
+logos: logos.concat(logos),
+actus: [
+{ date: '26 novembre 2026', titre: 'J-2 avant la grande soirée du handball', img: '/img/9fa2240140e657d3b6e701174773058f.jpg', lien: 'https://www.instagram.com/vitrolleshandball/p/DgNZdY6FSX4/' },
+{ date: '25 novembre 2026', titre: 'Le programme des matchs du week-end', img: '/img/f13bc731c55bef4f7b88ecc6651d9832.jpg', lien: 'https://www.instagram.com/vitrolleshandball/p/DgK45zUoV4l/' },
+{ date: '25 novembre 2026', titre: 'Nouveau partenaire : Diagadom', img: '/img/eee9fdae99f5a34042272e4efbe3b482.jpg', lien: 'https://www.instagram.com/vitrolleshandball/p/DgKR7nyFfq1/' }]
+};
+}
+}
+
+return Component;
+})();
+
+mountPage(PageLogic);
+</script>
+<script src="/js/forms.js"></script>
+</body>
+</html>

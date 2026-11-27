@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vitrolles Handball — Matchs</title>
+<meta name="description" content="Vitrolles Handball, le club de handball de Vitrolles depuis 1975 : équipes du baby-hand aux seniors, horaires d'entraînement, matchs, actualités et inscriptions.">
+<link rel="icon" type="image/png" href="/img/aaac56eb54b329d6da2da2156a085599.png">
+<meta property="og:title" content="Vitrolles Handball — Matchs">
+<meta property="og:description" content="Vitrolles Handball, le club de handball de Vitrolles depuis 1975 : équipes du baby-hand aux seniors, horaires d'entraînement, matchs, actualités et inscriptions.">
+<meta property="og:image" content="/img/f5f677778cc4b281da86ce52fe24be59.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#C8102E}a:hover{color:#9E0B23}
+h1,h2,h3{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.5px}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}
+.fade{animation:up .9s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.kb{animation:kb 9s ease-out both}
+@supports (animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 35%}}
+.lift{transition:transform .3s,box-shadow .3s}.lift:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(11,10,12,.15)}
+.btn{transition:transform .2s,filter .2s,background .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.nav{transition:color .2s}.nav:hover{color:#E2B33A !important}
+@media (max-width:760px){
+.hd-burger{display:inline-flex !important}
+.hd-nav,.hd-cta{display:none !important}
+.hd-open .hd-nav{display:flex !important;flex-direction:column;width:100%;order:3;padding-bottom:8px}
+.hd-open .hd-cta{display:inline-block !important;order:4;margin-bottom:12px}
+.hd-logo img{width:48px !important;height:48px !important}
+.hd-logo div{font-size:21px !important}
+.hd-wrap{padding:10px 18px !important}
+h1{font-size:clamp(44px,13vw,64px) !important;line-height:.95 !important;overflow-wrap:break-word}
+h2{font-size:clamp(32px,9.5vw,44px) !important}
+[style*="font-size: 64px"]{font-size:44px !important}
+[style*="font-size: 52px"],[style*="font-size: 48px"]{font-size:36px !important}
+[style*="minmax(480px"],[style*="minmax(320px"],[style*="minmax(300px"]{grid-template-columns:1fr !important}
+[style*="minmax(200px"]{grid-template-columns:1fr 1fr !important}
+[style*="minmax(200px"] > div{padding:22px 10px !important}
+[style*="padding: 104px"],[style*="padding: 96px"],[style*="padding: 88px"],[style*="padding: 72px"]{padding-top:56px !important;padding-bottom:56px !important}
+[style*="padding: 24px 24px 96px"],[style*="padding: 40px 24px 88px"],[style*="padding: 48px 24px 88px"]{padding-bottom:56px !important}
+[style*="max-width: 1240px"]{padding-left:18px !important;padding-right:18px !important}
+.hero-pad{padding:4px 18px 110px !important}
+.hero-img{position:relative !important;width:100% !important;height:300px !important}
+.hero-img img{object-position:100% center !important}
+.hero-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0B0A0C 0%,rgba(11,10,12,0) 50%)}
+.hero-grad{display:none !important}
+.m-hist{aspect-ratio:4/3 !important;object-position:center 30%}
+.m-actu{aspect-ratio:1/1 !important}
+.m-staff{aspect-ratio:4/5 !important;min-height:0 !important;height:auto !important;object-position:center top}
+.m-team{aspect-ratio:4/3 !important}
+.sc-name{font-size:17px !important}
+.sc-box{width:46px !important;font-size:28px !important;border-radius:10px !important}
+.sc-row{gap:8px !important}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}}
+</style>
+<style>[v-cloak]{display:none}</style>
+</head>
+<body>
+<div id="app" v-cloak></div>
+<script type="text/x-template" id="tpl">
+<div style="font-family: Inter, sans-serif; color: #0B0A0C; width: 100%">
+<vhb-header active="matchs"></vhb-header>
+
+<section style="position: relative; overflow: hidden; background: #0B0A0C; color: #fff">
+<img class="kb" src="/img/f1682adfea9a5bed0849845f99b17933.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .4">
+<div style="position: relative; max-width: 1240px; margin: 0 auto; padding: 104px 24px 96px">
+<div class="fade" style="font-size: 14px; color: #C9CED6"><a href="/" style="color: #C9CED6">Accueil</a> / Matchs</div>
+<h1 class="fade d1" style="font-size: 92px; line-height: .95; margin: 14px 0 18px">Calendrier &amp; <span style="color: #E2B33A">résultats</span></h1>
+<p class="fade d2" style="font-size: 20px; line-height: 1.6; color: #E4E7EB; margin: 0; max-width: 640px">Plus de 300 matchs par saison. Venez encourager nos équipes au gymnase !</p>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 24px">
+<div role="group" aria-label="Filtrer par équipe" style="display: flex; flex-wrap: wrap; gap: 10px">
+<template v-for="(f, $index) in V.filtres">
+<button type="button" class="btn" @click="f.pick" :aria-pressed="f.on" :style="'border: 2px solid #0B0A0C; background: '+(f.bg)+'; color: '+(f.fg)+'; padding: 12px 20px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer'">{{ f.label }}</button>
+</template>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 32px 24px 48px">
+<h2 class="rv" style="font-size: 48px; margin: 0 0 24px">À <span style="color: #C8102E">venir</span></h2>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<template v-for="(m, $index) in V.avenir">
+<article class="rv lift" style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; border: 1px solid #E2E5EA; border-left: 6px solid #E2B33A; border-radius: 16px; padding: 20px 24px; background: #fff">
+<div style="min-width: 120px"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 800">{{ m.date }}</div><div style="color: #4B5563">{{ m.heure }}</div></div>
+<div style="flex: 1 1 300px; min-width: 0"><div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600">{{ m.equipe }}</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; text-transform: uppercase; margin-top: 6px">Vitrolles vs {{ m.adv }}</div></div>
+<div :style="'font-weight: 600; color: '+(m.lieuColor)">{{ m.lieu }}</div>
+</article>
+</template>
+</div>
+</section>
+
+<section style="background: #F5F3EE">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 88px">
+<h2 class="rv" style="font-size: 48px; margin: 0 0 24px">Derniers <span style="color: #C8102E">résultats</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(480px, 1fr)); gap: 20px">
+<template v-for="(r, $index) in V.resultats">
+<article class="rv lift" style="background: #fff; color: #0B0A0C; border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 24px rgba(11,10,12,.08)">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 22px; background: #E2B33A; font-size: 15px; font-weight: 700"><span style="color: #0B0A0C; text-transform: uppercase; letter-spacing: .5px">{{ r.equipe }}</span><span style="color: #0B0A0C">{{ r.date }}</span></div>
+<div style="flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 16px; padding: 30px 22px 24px; font-family: 'Barlow Condensed', sans-serif; text-transform: uppercase">
+<div class="sc-name" :style="'text-align: right; font-size: 26px; font-weight: 700; line-height: 1.1; color: '+(r.hName)">{{ r.home }}</div>
+<div style="display: flex; align-items: center; gap: 6px">
+<span class="sc-box" :style="'width: 68px; text-align: center; padding: 8px 0; border-radius: 12px; font-size: 42px; font-weight: 800; line-height: 1; background: '+(r.hBg)+'; color: '+(r.hFg)">{{ r.hs }}</span>
+<span style="font-size: 30px; font-weight: 800; color: #9CA3AF">:</span>
+<span class="sc-box" :style="'width: 68px; text-align: center; padding: 8px 0; border-radius: 12px; font-size: 42px; font-weight: 800; line-height: 1; background: '+(r.aBg)+'; color: '+(r.aFg)">{{ r.as }}</span>
+</div>
+<div class="sc-name" :style="'text-align: left; font-size: 26px; font-weight: 700; line-height: 1.1; color: '+(r.aName)">{{ r.away }}</div>
+</div>
+<div style="display: flex; justify-content: center; padding: 0 18px 18px"><span :style="'background: '+(r.color)+'; color: #fff; padding: 7px 18px; border-radius: 999px; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px'">{{ r.issue }} · {{ r.lieu }}</span></div>
+</article>
+</template>
+</div>
+<div class="rv" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><a href="https://scorenco.com/hand/clubs/vitrolles-handball-jeunes-2jf7" class="btn" style="background: #C8102E; color: #fff; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700">Calendrier complet et classements</a><span style="color: #4B5563">Matchs et résultats issus des compétitions FFHandball (via Score'n'co), relevés le 25/11/2026.</span></div>
+</div>
+</section>
+
+<vhb-footer></vhb-footer>
+</div>
+</script>
+<script src="/js/vue.js"></script>
+<script src="/js/site.js"></script>
+<script>
+const PageLogic = (function(){
+
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { f: 'Toutes' }; }
+renderVals() {
+const S1 = 'Seniors 1 · PN', S2 = 'Seniors 2 · Excellence', U18 = 'Moins de 18', U15G = 'Moins de 15 garçons', U15F = 'Moins de 15 filles', U13A = 'Moins de 13 · équipe 1', U13B = 'Moins de 13 · équipe 2', U11 = 'Moins de 11';
+const all = [
+{ date: 'Sam. 28/11/2026', heure: '14h00', equipe: U11, adv: 'HB Côte Bleue', lieu: 'Extérieur' },
+{ date: 'Sam. 28/11/2026', heure: '16h30', equipe: U18, adv: 'Gardanne Simiane HB', lieu: 'Domicile' },
+{ date: 'Sam. 28/11/2026', heure: '18h45', equipe: S1, adv: 'Châteauneuf HB', lieu: 'Domicile' },
+{ date: 'Dim. 29/11/2026', heure: '11h00', equipe: U15F, adv: 'HBC Fosséen', lieu: 'Extérieur' },
+{ date: 'Dim. 29/11/2026', heure: '12h00', equipe: U13B, adv: 'BVHC Peyrollais', lieu: 'Extérieur' },
+{ date: 'Dim. 29/11/2026', heure: '13h00', equipe: U15G, adv: 'HB Côte Bleue', lieu: 'Extérieur' },
+{ date: 'Dim. 29/11/2026', heure: '15h00', equipe: S2, adv: 'HBC Arlésien', lieu: 'Domicile' },
+{ date: 'Dim. 29/11/2026', heure: '15h00', equipe: U13A, adv: 'CS Marseille Provence HB 2', lieu: 'Extérieur' },
+{ date: 'Sam. 05/12/2026', heure: '14h00', equipe: U11, adv: 'Lançon HB', lieu: 'Domicile' },
+{ date: 'Sam. 05/12/2026', heure: '14h00', equipe: U11, adv: 'Marignane HB 96', lieu: 'Extérieur' }
+];
+const res = [
+{ date: 'Sam. 21/11/2026', equipe: S1 + ' · Coupe de France', adv: 'Marignane HB 96', nous: 33, eux: 32, lieu: 'Domicile' },
+{ date: 'Dim. 15/11/2026', equipe: U18, adv: 'Salon HBC Provence', nous: 53, eux: 31, lieu: 'Extérieur' },
+{ date: 'Dim. 15/11/2026', equipe: U13B, adv: 'HBC La Fare', nous: 7, eux: 31, lieu: 'Domicile' },
+{ date: 'Sam. 14/11/2026', equipe: S1, adv: 'Bollène HBC', nous: 44, eux: 31, lieu: 'Extérieur' },
+{ date: 'Sam. 14/11/2026', equipe: S2, adv: 'Avignon Handball', nous: 36, eux: 38, lieu: 'Extérieur' },
+{ date: 'Sam. 14/11/2026', equipe: U15G, adv: 'HBC Arlésien', nous: 27, eux: 22, lieu: 'Domicile' },
+{ date: 'Sam. 14/11/2026', equipe: U15F, adv: 'Cauz Handball', nous: 7, eux: 44, lieu: 'Domicile' },
+{ date: 'Sam. 14/11/2026', equipe: U13A, adv: 'HB Côte Bleue 2', nous: 38, eux: 17, lieu: 'Domicile' },
+{ date: 'Sam. 14/11/2026', equipe: U11, adv: 'Rognac Velaux Coudoux HB', nous: 34, eux: 8, lieu: 'Domicile' }
+];
+const f = this.state.f;
+const keep = (m) => f === 'Toutes' || m.equipe === f || m.equipe.startsWith(f + ' ·');
+const labels = ['Toutes', 'Seniors 1', 'Seniors 2', 'Moins de 18', 'Moins de 15 garçons', 'Moins de 15 filles', 'Moins de 13', 'Moins de 11'];
+return {
+filtres: labels.map((l) => ({ label: l, on: String(l === f), bg: l === f ? '#0B0A0C' : '#fff', fg: l === f ? '#fff' : '#0B0A0C', pick: () => this.setState({ f: l }) })),
+avenir: all.filter(keep).map((m) => ({ ...m, lieuColor: m.lieu === 'Domicile' ? '#C8102E' : '#4B5563' })),
+resultats: res.filter(keep).map((m) => {
+const w = m.nous > m.eux, d = m.nous === m.eux, dom = m.lieu === 'Domicile';
+const win = { bg: '#C8102E', fg: '#fff' }, lose = { bg: '#EEF0F3', fg: '#4B5563' };
+const us = w ? win : d ? lose : lose, them = w ? lose : d ? lose : win;
+const H = dom ? us : them, A = dom ? them : us;
+return { ...m, home: dom ? 'Vitrolles' : m.adv, away: dom ? m.adv : 'Vitrolles', hs: dom ? m.nous : m.eux, as: dom ? m.eux : m.nous,
+hBg: H.bg, hFg: H.fg, aBg: A.bg, aFg: A.fg, hName: dom ? '#C8102E' : '#0B0A0C', aName: dom ? '#0B0A0C' : '#C8102E', hDot: dom ? '#C8102E' : '#9CA3AF', aDot: dom ? '#9CA3AF' : '#C8102E',
+issue: w ? 'Victoire' : d ? 'Nul' : 'Défaite', color: w ? '#15803D' : d ? '#4B5563' : '#C8102E' };
+})
+};
+}
+}
+
+return Component;
+})();
+
+mountPage(PageLogic);
+</script>
+<script src="/js/forms.js"></script>
+</body>
+</html>
