@@ -84,10 +84,12 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <h2 class="rv" style="font-size: 48px; margin: 0 0 24px">À <span style="color: #C8102E">venir</span></h2>
 <div style="display: flex; flex-direction: column; gap: 14px">
 <template v-for="(m, $index) in V.avenir">
-<article class="rv lift" style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; border: 1px solid #E2E5EA; border-left: 6px solid #E2B33A; border-radius: 16px; padding: 20px 24px; background: #fff">
+<article class="rv lift" style="display: flex; align-items: center; gap: 16px; border: 1px solid #E2E5EA; border-left: 6px solid #E2B33A; border-radius: 16px; padding: 20px 24px; background: #fff">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px">
 <div style="min-width: 120px"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 800">{{ m.date }}</div><div style="color: #4B5563">{{ m.heure }}</div></div>
-<div style="flex: 1 1 300px; min-width: 0"><div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600">{{ m.equipe }}</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; text-transform: uppercase; margin-top: 6px">Vitrolles vs {{ m.adv }}</div></div>
-<div :style="'font-weight: 600; color: '+(m.lieuColor)">{{ m.lieu }}</div>
+<div style="flex: 1 1 260px; min-width: 0"><div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600">{{ m.equipe }}</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; text-transform: uppercase; margin-top: 6px">Vitrolles vs {{ m.adv }}</div></div>
+</div>
+<div :style="'flex: none; align-self: center; background: '+(m.lieuColor)+'; color: #fff; padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px'">{{ m.lieu }}</div>
 </article>
 </template>
 </div>
