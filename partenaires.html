@@ -77,7 +77,7 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <h2 class="rv" style="font-size: 48px; margin: 0 0 28px">Institutions</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
 <template v-for="(l, $index) in V.institutions">
-<div class="rv lift" style="height: 160px; border: 1px solid #E2E5EA; border-radius: 18px; display: flex; align-items: center; justify-content: center; padding: 28px; box-sizing: border-box; background: #fff"><img :src="l.src" :alt="l.nom" style="max-width: 100%; max-height: 100%; object-fit: contain"></div>
+<div class="rv lift" style="height: 160px; border: 1px solid #E2E5EA; border-radius: 18px; display: flex; align-items: center; justify-content: center; padding: 28px; box-sizing: border-box; background: #fff"><a :href="l.lien || null" :target="l.lien ? '_blank' : null" rel="noopener" :title="l.lien ? 'Voir le site de ' + l.nom : null" style="display: flex; align-items: center; justify-content: center; width: 100%; height: 100%"><img :src="l.src" :alt="l.nom" style="max-width: 100%; max-height: 100%; object-fit: contain"></a></div>
 </template>
 </div>
 </section>
@@ -86,7 +86,7 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <h2 class="rv" style="font-size: 48px; margin: 0 0 28px">Entreprises <span style="color: #C8102E">partenaires</span></h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
 <template v-for="(l, $index) in V.entreprises">
-<div class="rv lift" :style="'height: 160px; border: 1px solid #E2E5EA; border-radius: 18px; display: flex; align-items: center; justify-content: center; padding: 28px; box-sizing: border-box; background: '+(l.bg)"><img :src="l.src" :alt="l.nom" style="max-width: 100%; max-height: 100%; object-fit: contain"></div>
+<div class="rv lift" :style="'height: 160px; border: 1px solid #E2E5EA; border-radius: 18px; display: flex; align-items: center; justify-content: center; padding: 28px; box-sizing: border-box; background: '+(l.bg)"><a :href="l.lien || null" :target="l.lien ? '_blank' : null" rel="noopener" :title="l.lien ? 'Voir le site de ' + l.nom : null" style="display: flex; align-items: center; justify-content: center; width: 100%; height: 100%"><img :src="l.src" :alt="l.nom" style="max-width: 100%; max-height: 100%; object-fit: contain"></a></div>
 </template>
 </div>
 </section>
@@ -126,22 +126,22 @@ renderVals() {
 const b = (id) => '/img/' + id + '.jpg';
 return {
 institutions: [
-{ nom: 'Fédération française de handball', src: '/img/de773597930dff43d6e892ccd20a14d2.png' },
+{ nom: 'Fédération française de handball', lien: 'https://www.ffhandball.fr', src: '/img/de773597930dff43d6e892ccd20a14d2.png' },
 { nom: 'Ligue Région Sud de handball', src: '/img/4a91ec95943a8f4b094a3294351513db.png' },
 { nom: 'Comité des Bouches-du-Rhône de handball', src: '/img/73976a3073f0d31705290455b6073f8a.png' },
-{ nom: 'Ville de Vitrolles', src: '/img/ef1981bdf278293fba39a129634e53b4.png' }
+{ nom: 'Ville de Vitrolles', lien: 'https://www.vitrolles13.fr', src: '/img/ef1981bdf278293fba39a129634e53b4.png' }
 ],
 entreprises: [
-{ nom: 'Pano sign service', src: '/img/41c9cc9773f0cf91f4732677e567c12d.webp', bg: '#fff' },
-{ nom: "SoCoo'c", src: '/img/41332cd3588f89676d44611b32feb7be.png', bg: '#fff' },
-{ nom: 'Traiteur du 8 Mai', src: '/img/d1920ad6f1e0344942f7169fd4c17f8d.webp', bg: '#fff' },
-{ nom: 'SEDES', src: '/img/0e7154b427aa2be0563f5600c95d3667.webp', bg: '#fff' },
+{ nom: 'Pano sign service', lien: 'https://www.pano-group.com', src: '/img/41c9cc9773f0cf91f4732677e567c12d.webp', bg: '#fff' },
+{ nom: "SoCoo'c", lien: 'https://www.socooc.com', src: '/img/41332cd3588f89676d44611b32feb7be.png', bg: '#fff' },
+{ nom: 'Traiteur du 8 Mai', lien: 'https://www.traiteurdu8mai.fr/', src: '/img/d1920ad6f1e0344942f7169fd4c17f8d.webp', bg: '#fff' },
+{ nom: 'SEDES', lien: 'https://sedes-coffrages.fr/', src: '/img/0e7154b427aa2be0563f5600c95d3667.webp', bg: '#fff' },
 { nom: 'Cova Formation', src: '/img/9054d12a9e592e9938a1e35945d4db4e.png', bg: '#fff' },
-{ nom: 'V and B Vitrolles', src: '/img/9cca28e6c82f4c4385ef2f02bc8e42ae.png', bg: '#0B0A0C' },
-{ nom: 'Fit Sisters', src: '/img/a7c1a13b020f40a6bc922cdb32228b27.png', bg: '#fff' },
-{ nom: 'Diagadom', src: '/img/b578e328b887f0ce1f25232a45799397.png', bg: '#fff' },
+{ nom: 'V and B Vitrolles', lien: 'https://vandb.fr', src: '/img/9cca28e6c82f4c4385ef2f02bc8e42ae.png', bg: '#0B0A0C' },
+{ nom: 'Fit Sisters', lien: 'https://fitsisters.fr', src: '/img/a7c1a13b020f40a6bc922cdb32228b27.png', bg: '#fff' },
+{ nom: 'Diagadom', lien: 'https://www.diagadom.com', src: '/img/b578e328b887f0ce1f25232a45799397.png', bg: '#fff' },
 { nom: 'Des Sports', src: '/img/20d6e01d10967bc110fc527b1a2c2030.webp', bg: '#0B0A0C' },
-{ nom: 'Madewis', src: '/img/b79b3a99307652805f4c776720f5c480.png', bg: '#fff' }
+{ nom: 'Madewis', lien: 'https://www.madewis-store.com/fr', src: '/img/b79b3a99307652805f4c776720f5c480.png', bg: '#fff' }
 ]
 };
 }
