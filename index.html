@@ -247,7 +247,7 @@ const PageLogic = (function(){
 class Component extends DCLogic {
 renderVals() {
 const b = (id) => '/img/' + id + '.jpg';
-if (this._intro === undefined) { let seen = false; try { seen = sessionStorage.getItem('vhb-intro') === '1'; sessionStorage.setItem('vhb-intro', '1'); } catch (e) {} this._intro = !seen; }
+if (this._intro === undefined) this._intro = true;
 const intro = this._intro && !(this.state && this.state.skip);
 const logos = [
 { nom: 'Fédération française de handball', src: '/img/de773597930dff43d6e892ccd20a14d2.png', bg: '#fff' },
