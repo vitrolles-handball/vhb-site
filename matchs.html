@@ -89,7 +89,7 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <div style="min-width: 120px"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 800">{{ m.date }}</div><div style="color: #4B5563">{{ m.heure }}</div></div>
 <div style="flex: 1 1 260px; min-width: 0"><div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600">{{ m.equipe }}</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; text-transform: uppercase; margin-top: 6px">Vitrolles vs {{ m.adv }}</div></div>
 </div>
-<div :style="'flex: none; align-self: center; background: '+(m.lieuColor)+'; color: #fff; padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px'">{{ m.lieu }}</div>
+<div :style="'flex: none; align-self: center; background: '+(m.lieuColor)+'; color: '+(m.lieuText)+'; padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px'">{{ m.lieu }}</div>
 </article>
 </template>
 </div>
@@ -159,7 +159,7 @@ const keep = (m) => f === 'Toutes' || m.equipe === f || m.equipe.startsWith(f + 
 const labels = ['Toutes', 'Seniors 1', 'Seniors 2', 'Moins de 18', 'Moins de 15 garçons', 'Moins de 15 filles', 'Moins de 13', 'Moins de 11'];
 return {
 filtres: labels.map((l) => ({ label: l, on: String(l === f), bg: l === f ? '#0B0A0C' : '#fff', fg: l === f ? '#fff' : '#0B0A0C', pick: () => this.setState({ f: l }) })),
-avenir: all.filter(keep).map((m) => ({ ...m, lieuColor: m.lieu === 'Domicile' ? '#C8102E' : '#4B5563' })),
+avenir: all.filter(keep).map((m) => ({ ...m, lieuColor: m.lieu === 'Domicile' ? '#C8102E' : '#E2B33A', lieuText: m.lieu === 'Domicile' ? '#fff' : '#0B0A0C' })),
 resultats: res.filter(keep).map((m) => {
 const w = m.nous > m.eux, d = m.nous === m.eux, dom = m.lieu === 'Domicile';
 const win = { bg: '#C8102E', fg: '#fff' }, lose = { bg: '#EEF0F3', fg: '#4B5563' };
