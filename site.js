@@ -1,3 +1,17 @@
+/* Navigation : retour en haut et à l'accueil quand on revient sur le site */
+(function () {
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+  var home = location.pathname === '/' || location.pathname === '/index' || location.pathname === '/index.html';
+  var nav = (performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {};
+  if (nav.type === 'reload' && !home) { location.replace('/'); return; }
+  window.scrollTo(0, 0);
+  window.addEventListener('load', function () { if (!location.hash) window.scrollTo(0, 0); });
+  var hiddenAt = 0;
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) { hiddenAt = Date.now(); return; }
+    if (hiddenAt && Date.now() - hiddenAt > 10 * 60 * 1000) location.replace('/');
+  });
+})();
 /* Petit moteur qui fait tourner la logique des pages de la maquette avec Vue 3 */
 class DCLogic {
   constructor(props) { this.props = props || {}; this.state = {}; }
