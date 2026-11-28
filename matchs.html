@@ -89,7 +89,7 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <div style="min-width: 120px"><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 800">{{ m.date }}</div><div style="color: #4B5563">{{ m.heure }}</div></div>
 <div style="flex: 1 1 260px; min-width: 0"><div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 600">{{ m.equipe }}</div><div style="font-family: 'Barlow Condensed', sans-serif; font-size: 28px; font-weight: 700; text-transform: uppercase; margin-top: 6px">Vitrolles vs {{ m.adv }}</div></div>
 </div>
-<div :style="'flex: none; align-self: center; background: '+(m.lieuColor)+'; color: '+(m.lieuText)+'; padding: 7px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px'">{{ m.lieu }}</div>
+<div style="flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px"><div :style="'width: 40px; height: 40px; border-radius: 50%; background: '+(m.lieuColor)+'; display: flex; align-items: center; justify-content: center'"><template v-if="m.dom"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" :fill="m.lieuText"><path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3z"></path></svg></template><template v-if="m.ext"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" :fill="m.lieuText"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"></path></svg></template></div><div :style="'background: '+(m.lieuColor)+'; color: '+(m.lieuText)+'; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px'">{{ m.lieu }}</div></div>
 </article>
 </template>
 </div>
@@ -159,7 +159,7 @@ const keep = (m) => f === 'Toutes' || m.equipe === f || m.equipe.startsWith(f + 
 const labels = ['Toutes', 'Seniors 1', 'Seniors 2', 'Moins de 18', 'Moins de 15 garçons', 'Moins de 15 filles', 'Moins de 13', 'Moins de 11'];
 return {
 filtres: labels.map((l) => ({ label: l, on: String(l === f), bg: l === f ? '#0B0A0C' : '#fff', fg: l === f ? '#fff' : '#0B0A0C', pick: () => this.setState({ f: l }) })),
-avenir: all.filter(keep).map((m) => ({ ...m, lieuColor: m.lieu === 'Domicile' ? '#C8102E' : '#E2B33A', lieuText: m.lieu === 'Domicile' ? '#fff' : '#0B0A0C' })),
+avenir: all.filter(keep).map((m) => ({ ...m, lieuColor: m.lieu === 'Domicile' ? '#C8102E' : '#E2B33A', lieuText: m.lieu === 'Domicile' ? '#fff' : '#0B0A0C', dom: m.lieu === 'Domicile', ext: m.lieu !== 'Domicile' })),
 resultats: res.filter(keep).map((m) => {
 const w = m.nous > m.eux, d = m.nous === m.eux, dom = m.lieu === 'Domicile';
 const win = { bg: '#C8102E', fg: '#fff' }, lose = { bg: '#EEF0F3', fg: '#4B5563' };
