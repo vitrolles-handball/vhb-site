@@ -146,9 +146,9 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px">
 <template v-for="(m, $index) in V.matchs">
 <article class="rv lift" style="border: 1px solid #E2E5EA; border-left: 6px solid #E2B33A; border-radius: 16px; padding: 24px; background: #fff">
-<div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">{{ m.equipe }}</div>
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 10px"><div style="display: inline-block; background: #0B0A0C; color: #fff; padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">{{ m.equipe }}</div><div :style="'flex: none; background: '+(m.lieuColor)+'; color: #fff; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .5px'">{{ m.lieu }}</div></div>
 <div style="font-family: 'Barlow Condensed', sans-serif; font-size: 30px; font-weight: 700; text-transform: uppercase; margin: 16px 0 8px">Vitrolles vs {{ m.adv }}</div>
-<div style="color: #4B5563">{{ m.quand }} · {{ m.lieu }}</div>
+<div style="color: #4B5563">{{ m.quand }}</div>
 </article>
 </template>
 </div>
@@ -270,9 +270,9 @@ intro: intro,
 rootCls: this._intro ? 'withintro' : '',
 skip: () => this.setState({ skip: true }),
 matchs: [
-{ equipe: 'Moins de 18', adv: 'Gardanne Simiane HB', quand: 'Sam. 28/11/2026 · 16h30', lieu: 'Domicile' },
-{ equipe: 'Seniors 1 · PN', adv: 'Châteauneuf HB', quand: 'Sam. 28/11/2026 · 18h45', lieu: 'Domicile' },
-{ equipe: 'Seniors 2 · Excellence', adv: 'HBC Arlésien', quand: 'Dim. 29/11/2026 · 15h00', lieu: 'Domicile' }
+{ equipe: 'Moins de 18', adv: 'Gardanne Simiane HB', quand: 'Sam. 28/11/2026 · 16h30', lieu: 'Domicile', lieuColor: '#C8102E' },
+{ equipe: 'Seniors 1 · PN', adv: 'Châteauneuf HB', quand: 'Sam. 28/11/2026 · 18h45', lieu: 'Domicile', lieuColor: '#C8102E' },
+{ equipe: 'Seniors 2 · Excellence', adv: 'HBC Arlésien', quand: 'Dim. 29/11/2026 · 15h00', lieu: 'Domicile', lieuColor: '#C8102E' }
 ],
 staff: [
 { nom: 'Éric Quintin', role: 'Responsable filière jeunes', photo: '/img/94a5754bbe2dbd2a3c379e2ada14f910.jpg' },
