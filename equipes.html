@@ -104,6 +104,7 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px">
 <template v-for="(j, $index) in V.jeunes">
 <article class="rv lift" style="border: 1px solid #E2E5EA; border-top: 6px solid #E2B33A; border-radius: 18px; padding: 24px; background: #fff">
+<template v-if="j.img"><img :src="j.img" :alt="j.nom" style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; display: block; margin: 0 0 18px"></template>
 <div style="color: #4B5563; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 1px">{{ j.age }}</div>
 <h3 style="font-size: 30px; margin: 8px 0 10px">{{ j.nom }}</h3>
 <p style="margin: 0 0 6px; color: #0B0A0C; font-weight: 600">{{ j.coach }}</p>
@@ -142,7 +143,7 @@ const H = [{ jour: '[JOUR]', heure: '[HEURE DÉBUT – HEURE FIN]' }, { jour: '[
 const mk = (id, horaires) => ({ open: open === id, exp: String(open === id), label: open === id ? 'Masquer les horaires' : "Voir les horaires d'entraînement", horaires: horaires || H, toggle: () => this.setState({ open: open === id ? null : id }) });
 const jeunes = [
 { age: 'Départementale Pré-excellence', nom: 'Moins de 18 ans', coach: 'Entraîneur : Fred Périn', adj: 'Adjointe : Magali Muingilu', horaires: [{ jour: 'Mardi', heure: '17h30 – 20h00 · Gymnase Maurice Piot' }, { jour: 'Jeudi', heure: '18h30 – 20h00 · Gymnase Coubertin' }, { jour: 'Vendredi', heure: '18h30 – 20h30 (avec les Seniors 2) · Gymnase Maurice Piot' }] },
-{ age: 'Départementale Pré-excellence', nom: 'Moins de 15 ans garçons', coach: 'Entraîneur : Mathieu Ferrand', adj: 'Tuteur : Salahdine Chenanef', horaires: [{ jour: 'Lundi', heure: '17h30 – 19h30 · Gymnase Maurice Piot' }, { jour: 'Mercredi', heure: '17h30 – 19h30 · Gymnase Maurice Piot' }, { jour: 'Jeudi', heure: '18h30 – 20h00 · Gymnase Maurice Piot' }] },
+{ age: 'Départementale Pré-excellence', nom: 'Moins de 15 ans garçons', img: '/img/equipe_u15g.jpg', coach: 'Entraîneur : Mathieu Ferrand', adj: 'Tuteur : Salahdine Chenanef', horaires: [{ jour: 'Lundi', heure: '17h30 – 19h30 · Gymnase Maurice Piot' }, { jour: 'Mercredi', heure: '17h30 – 19h30 · Gymnase Maurice Piot' }, { jour: 'Jeudi', heure: '18h30 – 20h00 · Gymnase Maurice Piot' }] },
 { age: 'Départementale', nom: 'Moins de 15 ans filles', coach: 'Entraîneure : Magali Muingilu', adj: '', horaires: [{ jour: 'Jeudi', heure: '17h00 – 18h30 · Gymnase Coubertin' }, { jour: 'Vendredi', heure: '17h30 – 19h00 · Gymnase Maurice Piot' }] },
 { age: 'Nés en 2014 et 2015 · départementale, niveaux haut et standard', nom: 'Moins de 13 ans · 2 équipes', coach: 'Entraîneurs : Sacha Roberge et Quintin Horace', adj: 'Tuteur : Yann Quintin', horaires: [{ jour: 'Lundi', heure: '17h00 – 18h30 · Gymnase Coubertin' }, { jour: 'Mercredi', heure: '16h00 – 18h00 · Gymnase Maurice Piot' }, { jour: 'Jeudi', heure: '17h30 – 19h00 · Gymnase Maurice Piot' }] },
 { age: 'Nés en 2016 et 2017 · départementale, niveau standard', nom: 'Moins de 11 ans', coach: 'Entraîneurs : Thierry Lhemurier, Sophie Agneli et Éric Quintin', adj: '', horaires: [{ jour: 'Lundi', heure: '18h00 – 19h15 · Gymnase Coubertin' }, { jour: 'Mercredi', heure: '18h00 – 19h15 · Gymnase Coubertin' }] },
