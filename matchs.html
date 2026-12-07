@@ -115,7 +115,7 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 </article>
 </template>
 </div>
-<div class="rv" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><a href="https://www.ffhandball.fr/competitions/saison-2026-2027-22/recherche/?type=structure&q=Vitrolles" target="_blank" rel="noopener" class="btn" style="background: #C8102E; color: #fff; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700">Calendrier complet et classements</a><span style="color: #4B5563">Matchs et résultats issus du site de la Fédération française de handball, relevés le 04/12/2026.</span></div>
+<div class="rv" style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><a href="https://www.ffhandball.fr/competitions/saison-2026-2027-22/recherche/?type=structure&q=Vitrolles" target="_blank" rel="noopener" class="btn" style="background: #C8102E; color: #fff; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 700">Calendrier complet et classements</a><span style="color: #4B5563">Matchs et résultats issus du site de la Fédération française de handball, relevés le 07/12/2026.</span></div>
 </div>
 </section>
 
@@ -132,29 +132,26 @@ constructor(p) { super(p); this.state = { f: 'Toutes' }; }
 renderVals() {
 const S1 = 'Seniors 1 · PN', S2 = 'Seniors 2 · Excellence', U18 = 'Moins de 18', U15G = 'Moins de 15 garçons', U15F = 'Moins de 15 filles', U13A = 'Moins de 13 · équipe 1', U13B = 'Moins de 13 · équipe 2', U11 = 'Moins de 11';
 const all = [
-{ date: 'Sam. 05/12/2026', heure: '14h00', equipe: U11, adv: 'Lançon HB', lieu: 'Domicile' },
-{ date: 'Sam. 05/12/2026', heure: '14h00', equipe: U11, adv: 'Marignane HB 96', lieu: 'Extérieur' },
-{ date: 'Sam. 05/12/2026', heure: '15h30', equipe: U13B, adv: 'HBC Pertuis', lieu: 'Extérieur' },
-{ date: 'Sam. 05/12/2026', heure: '16h00', equipe: U15G, adv: 'AC La Ciotat', lieu: 'Domicile' },
-{ date: 'Sam. 05/12/2026', heure: '18h00', equipe: U15F, adv: 'Marseille Nord HB', lieu: 'Domicile' },
-{ date: 'Sam. 05/12/2026', heure: '18h30', equipe: U18, adv: 'Cauz HB', lieu: 'Extérieur' },
-{ date: 'Dim. 06/12/2026', heure: '09h00', equipe: U13A, adv: 'Rognac Velaux Coudoux HB 2', lieu: 'Extérieur' },
-{ date: 'Dim. 06/12/2026', heure: '17h00', equipe: S1, adv: 'HB Saint-Martinois', lieu: 'Extérieur' },
 { date: 'Sam. 12/12/2026', heure: '14h00', equipe: U15F, adv: 'HBC Tretsois', lieu: 'Domicile' },
 { date: 'Sam. 12/12/2026', heure: '16h00', equipe: U13A, adv: 'HBC Cadolive Bassin Minier', lieu: 'Domicile' },
 { date: 'Sam. 12/12/2026', heure: '16h00', equipe: U15G, adv: 'Marseille Nord HB', lieu: 'Extérieur' },
-{ date: 'Sam. 12/12/2026', heure: '19h00', equipe: U18, adv: 'BVHC Peyrollais', lieu: 'Domicile' }
+{ date: 'Sam. 12/12/2026', heure: '19h00', equipe: U18, adv: 'BVHC Peyrollais', lieu: 'Domicile' },
+{ date: 'Dim. 13/12/2026', heure: '14h45', equipe: S2, adv: 'Olympique Club Sorguais', lieu: 'Domicile' },
+{ date: 'Dim. 13/12/2026', heure: '17h00', equipe: S1, adv: 'Rognac Velaux Coudoux HB', lieu: 'Domicile' }
 ];
 const res = [
+{ date: 'Dim. 06/12/2026', equipe: S1, adv: 'HB Saint-Martinois', nous: 42, eux: 32, lieu: 'Extérieur' },
+{ date: 'Dim. 06/12/2026', equipe: U13A, adv: 'Rognac Velaux Coudoux HB 2', nous: 31, eux: 18, lieu: 'Extérieur' },
+{ date: 'Sam. 05/12/2026', equipe: U18, adv: 'Cauz HB', nous: 30, eux: 34, lieu: 'Extérieur' },
+{ date: 'Sam. 05/12/2026', equipe: U15F, adv: 'Marseille Nord HB', nous: 17, eux: 25, lieu: 'Domicile' },
+{ date: 'Sam. 05/12/2026', equipe: U15G, adv: 'AC La Ciotat', nous: 25, eux: 27, lieu: 'Domicile' },
+{ date: 'Sam. 05/12/2026', equipe: U13B, adv: 'HBC Pertuis', nous: 23, eux: 35, lieu: 'Extérieur' },
+{ date: 'Sam. 05/12/2026', equipe: U11, adv: 'Lançon HB', nous: 19, eux: 7, lieu: 'Domicile' },
+{ date: 'Sam. 05/12/2026', equipe: U11, adv: 'Marignane HB 96', nous: 6, eux: 23, lieu: 'Extérieur' },
 { date: 'Dim. 29/11/2026', equipe: S2, adv: 'HBC Arlésien', nous: 28, eux: 25, lieu: 'Domicile' },
 { date: 'Dim. 29/11/2026', equipe: U13A, adv: 'CS Marseille Provence HB', nous: 31, eux: 23, lieu: 'Extérieur' },
-{ date: 'Dim. 29/11/2026', equipe: U13B, adv: 'BVHC Peyrollais', nous: 17, eux: 31, lieu: 'Extérieur' },
 { date: 'Dim. 29/11/2026', equipe: U15G, adv: 'HB Côte Bleue', nous: 38, eux: 25, lieu: 'Extérieur' },
-{ date: 'Dim. 29/11/2026', equipe: U15F, adv: 'HBC Fosséen', nous: 10, eux: 38, lieu: 'Extérieur' },
-{ date: 'Sam. 28/11/2026', equipe: S1, adv: 'Châteauneuf HB', nous: 36, eux: 28, lieu: 'Domicile' },
-{ date: 'Sam. 28/11/2026', equipe: U18, adv: 'Gardanne Simiane HB', nous: 37, eux: 36, lieu: 'Domicile' },
-{ date: 'Sam. 28/11/2026', equipe: U11, adv: 'HB Côte Bleue', nous: 23, eux: 18, lieu: 'Extérieur' },
-{ date: 'Sam. 21/11/2026', equipe: S1 + ' · Coupe de France', adv: 'Marignane HB 96', nous: 33, eux: 32, lieu: 'Domicile' }
+{ date: 'Dim. 29/11/2026', equipe: U13B, adv: 'BVHC Peyrollais', nous: 17, eux: 31, lieu: 'Extérieur' }
 ];
 const f = this.state.f;
 const keep = (m) => f === 'Toutes' || m.equipe === f || m.equipe.startsWith(f + ' ·');
