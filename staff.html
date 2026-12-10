@@ -80,7 +80,7 @@ h2{font-size:clamp(32px,9.5vw,44px) !important}
 <div :style="'flex: 1 1 420px; min-width: 0; padding: 44px; display: flex; flex-direction: column; justify-content: center; border-top: 6px solid '+(s.color)">
 <div :style="'color: '+(s.color)+'; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 1px'">{{ s.role }}</div>
 <h2 style="font-size: 52px; margin: 10px 0 16px">{{ s.nom }}</h2>
-<p style="margin: 0 0 20px; color: #4B5563; font-size: 17px; line-height: 1.7">{{ s.bio }}</p>
+<p v-if="s.bio" style="margin: 0 0 20px; color: #4B5563; font-size: 17px; line-height: 1.7">{{ s.bio }}</p>
 <template v-if="s.wiki"><a :href="s.wiki" class="btn" style="align-self: start; border: 2px solid #0B0A0C; color: #0B0A0C; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600">Son parcours sur Wikipédia</a></template>
 </div>
 </article>
@@ -106,10 +106,10 @@ class Component extends DCLogic {
 renderVals() {
 const b = (id) => '/img/' + id + '.jpg';
 const s = [
-{ nom: 'Éric Quintin', role: 'Responsable filière jeunes', photo: '/img/94a5754bbe2dbd2a3c379e2ada14f910.jpg', bio: 'Ancien international français, il pilote la filière jeunes du club. [PRÉSENTATION À COMPLÉTER]', wiki: 'https://fr.wikipedia.org/wiki/%C3%89ric_Quintin' },
-{ nom: 'Salahdine Chenanef', role: 'Entraîneur Seniors 1 (Pré-Nationale)', photo: '/img/076979b3c999071d050b2ce74d6f28fa.jpg', bio: '[PRÉSENTATION À COMPLÉTER : parcours, diplômes, équipes encadrées]', wiki: '' },
-{ nom: 'Yann Quintin', role: 'Responsable filière jeunes & entraîneur adjoint', photo: '/img/7a344ede4b1b657c3a431688a446b8a9.jpg', bio: '[PRÉSENTATION À COMPLÉTER : parcours, diplômes, équipes encadrées]', wiki: '' },
-{ nom: 'Daouda Karaboué', role: 'Responsable filière gardiens de but & entraîneur adjoint', photo: '/img/28bee96740ec41b9f9489aa2e48de687.jpg', bio: 'Ancien gardien de but de l’équipe de France, il transmet son expérience aux gardiens du club. [PRÉSENTATION À COMPLÉTER]', wiki: 'https://fr.wikipedia.org/wiki/Daouda_Karabou%C3%A9' }
+{ nom: 'Éric Quintin', role: 'Responsable filière jeunes', photo: '/img/94a5754bbe2dbd2a3c379e2ada14f910.jpg', bio: 'Ancien international français, il pilote la filière jeunes du club.', wiki: 'https://fr.wikipedia.org/wiki/%C3%89ric_Quintin' },
+{ nom: 'Salahdine Chenanef', role: 'Entraîneur Seniors 1 (Pré-Nationale)', photo: '/img/076979b3c999071d050b2ce74d6f28fa.jpg', bio: '', wiki: '' },
+{ nom: 'Yann Quintin', role: 'Responsable filière jeunes & entraîneur adjoint', photo: '/img/7a344ede4b1b657c3a431688a446b8a9.jpg', bio: '', wiki: '' },
+{ nom: 'Daouda Karaboué', role: 'Responsable filière gardiens de but & entraîneur adjoint', photo: '/img/28bee96740ec41b9f9489aa2e48de687.jpg', bio: 'Ancien gardien de but de l’équipe de France, il transmet son expérience aux gardiens du club.', wiki: 'https://fr.wikipedia.org/wiki/Daouda_Karabou%C3%A9' }
 ];
 return { staff: s.map((x, i) => ({ ...x, dir: i % 2 ? 'row-reverse' : 'row', color: i % 2 ? '#C8102E' : '#0B0A0C' })) };
 }
