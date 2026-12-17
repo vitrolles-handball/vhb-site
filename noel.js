@@ -23,7 +23,7 @@
     '.noel-bonnet{position:absolute;left:33px;top:-18px;width:38px;height:33px;transform:rotate(30deg);pointer-events:none;filter:drop-shadow(0 2px 2px rgba(0,0,0,.4))}',
     '.noel-neige{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:10000}',
     
-    '@media (max-width:760px){.hd-logo{gap:22px !important}.noel-bonnet{width:32px;height:28px;left:34px;top:-14px}}',
+    '@media (max-width:760px){.hd-logo{gap:20px !important}.noel-bonnet{width:33px;height:29px;left:27px;top:-15px}}',
     '@media (max-width:600px){.noel-bandeau{font-size:12.5px;padding:8px 36px}.noel-bandeau b{display:block;margin:2px 0 0}}',
     '@media (prefers-reduced-motion:reduce){.noel-ampoule .v,.noel-ampoule .h{animation:none}}'
   ].join('\n');
