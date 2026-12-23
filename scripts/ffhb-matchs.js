@@ -11,6 +11,8 @@ window.VHB_FFHB = null;
   const RECHERCHES = ['pre nationale masculin', 'excellence territorial masculin', 'coupe de france regionale masculine',
     'U18 masculins', 'U17 masculins', 'U15 masculins', 'U15 feminins', 'U13 masculins', 'U11 masculins', 'U11 mixtes'];
   const STRUCTURES = /BOUCHES DU RHONE|LIGUE REGION SUD|PROVENCE/i;
+  // La Coupe de France est gérée par la Fédération, pas par la Ligue : on ne garde que la régionale masculine.
+  const estCoupe = (c) => c.type === 'COUPE_DE_FRANCE' && /REGIONALE MASCULINE/i.test(c.libelle || '');
   const dec = (h) => h.replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/&amp;/g, '&');
   const get = async (u) => { const r = await fetch(u); return r.ok ? dec(await r.text()) : ''; };
   const slug = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -22,11 +24,11 @@ window.VHB_FFHB = null;
     const h = await get(`/competitions/${saison}/recherche/?type=competition&q=${encodeURIComponent(q)}`);
     const m = h.match(/"results":(\[.*?\])\s*,\s*"/s);
     let res = []; try { res = JSON.parse(m[1]); } catch (e) {}
-    for (const c of res) if (STRUCTURES.test(c.structure_libelle || '')) comps.set(c.id, c);
+    for (const c of res) if (STRUCTURES.test(c.structure_libelle || '') || estCoupe(c)) comps.set(c.id, c);
   }
   const matchs = [], vus = new Set();
   for (const c of comps.values()) {
-    const type = c.type === 'REGIONAL' ? 'regional' : c.type === 'DEPARTEMENTAL' ? 'departemental' : 'national';
+    const type = c.type === 'COUPE_DE_FRANCE' ? 'coupe-de-france' : c.type === 'REGIONAL' ? 'regional' : c.type === 'DEPARTEMENTAL' ? 'departemental' : 'national';
     const types = [type, 'coupe-de-france', 'regional', 'departemental', 'national'];
     let base = '', h = '';
     for (const t of [...new Set(types)]) { base = `/competitions/${saison}/${t}/${slug(c.libelle)}-${c.id}/`; h = await get(base); if (h) break; }
